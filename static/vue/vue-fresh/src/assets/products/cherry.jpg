@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="300px" height="300px" viewBox="0 0 300 300" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>樱桃</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <circle id="樱桃1" fill="#F44336" cx="100" cy="150" r="30"></circle>
+        <circle id="樱桃2" fill="#F44336" cx="200" cy="150" r="30"></circle>
+        <path d="M90,120 L80,100 C85,90 95,90 100,100 L90,120 Z" id="茎1" fill="#4CAF50"></path>
+        <path d="M190,120 L180,100 C185,90 195,90 200,100 L190,120 Z" id="茎2" fill="#4CAF50"></path>
+    </g>
+</svg>

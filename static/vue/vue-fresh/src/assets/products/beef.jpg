@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="300px" height="300px" viewBox="0 0 300 300" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>牛肉</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <rect id="肉块" fill="#8B4513" x="80" y="100" width="140" height="100" rx="10"></rect>
+        <circle id="脂肪1" fill="#F5F5F5" cx="120" cy="130" r="10"></circle>
+        <circle id="脂肪2" fill="#F5F5F5" cx="180" cy="150" r="15"></circle>
+        <text id="牛肉" font-family="PingFangSC-Regular, PingFang SC" font-size="24" font-weight="normal" fill="#FFFFFF">
+            <tspan x="120" y="180">牛肉</tspan>
+        </text>
+    </g>
+</svg>

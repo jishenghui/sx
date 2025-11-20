@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="300px" height="300px" viewBox="0 0 300 300" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>苹果</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <circle id="苹果主体" fill="#FF5252" cx="150" cy="150" r="100"></circle>
+        <path d="M150,50 C180,30 220,40 230,80 C240,120 220,160 180,170 C140,180 100,170 90,130 C80,90 120,70 150,50 Z" id="叶子" fill="#4CAF50"></path>
+        <rect id="果柄" fill="#795548" x="145" y="40" width="10" height="20" rx="5"></rect>
+    </g>
+</svg>

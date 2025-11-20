@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200px" height="200px" viewBox="0 0 200 200" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>生鲜商城Logo</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <rect id="矩形" fill="#42B983" x="0" y="0" width="200" height="200" rx="20"></rect>
+        <circle id="椭圆形" fill="#FFFFFF" cx="100" cy="80" r="40"></circle>
+        <path d="M100,120 C130,120 150,140 150,170 L50,170 C50,140 70,120 100,120 Z" id="路径" fill="#8BC34A"></path>
+        <text id="生鲜" font-family="PingFangSC-Semibold, PingFang SC" font-size="36" font-weight="500" fill="#FFFFFF">
+            <tspan x="60" y="115">生鲜</tspan>
+        </text>
+    </g>
+</svg>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="300px" height="300px" viewBox="0 0 300 300" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>大米</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <rect id="米袋" fill="#FFC107" x="50" y="100" width="200" height="150" rx="10"></rect>
+        <path d="M50,100 L150,50 L250,100" id="米袋顶部" fill="#FFA000"></path>
+        <text id="大米" font-family="PingFangSC-Regular, PingFang SC" font-size="24" font-weight="normal" fill="#795548">
+            <tspan x="120" y="180">大米</tspan>
+        </text>
+    </g>
+</svg>

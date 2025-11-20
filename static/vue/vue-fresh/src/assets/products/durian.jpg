@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="200" fill="#f5f5dc"/>
+  <path d="M100,40 C130,40 160,70 160,100 C160,130 130,160 100,160 C70,160 40,130 40,100 C40,70 70,40 100,40 Z" fill="#d2b48c"/>
+  <path d="M85,85 L95,95 M105,105 L115,115 M75,105 L85,115 M115,85 L125,95" stroke="#8b4513" stroke-width="2"/>
+  <text x="100" y="180" font-family="Arial" font-size="16" fill="#333" text-anchor="middle">榴莲</text>
+</svg>
